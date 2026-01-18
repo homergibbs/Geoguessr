@@ -1,0 +1,515 @@
+[
+  {
+    "title": "Czechia VS Slovakia",
+    "layout": 2,
+    "comment": "",
+    "images": [
+      {
+        "path": "65bd4fcc-e8dc-4d56-ab4e-eda96bfed3c2_landscape_czechia.png",
+        "label": "The Czech landscape is fairly rolling, with a lot of hills and altitude changes, but not a lot of tall mountains. Generally speaking, Slovakia has more mountains, but also more completely flat areas.",
+        "position": 1
+      },
+      {
+        "path": "936503d8-d6d4-4427-b57d-c66794ce5f43_landscape_slovakia.png",
+        "label": "The Slovak landscape varies between very mountainous and completely flat. Generally speaking, Czechia is hillier, but less mountainous.",
+        "position": 2
+      },
+      {
+        "path": "55c2db25-2f0a-4c33-94a4-f8fb6236ff3c_language_czechia.png",
+        "label": "Czech uses the letters Ř, Ě and Ů.",
+        "position": 3
+      },
+      {
+        "path": "0b1a89a6-47d7-403a-9b67-0a0b5b7af335_language_slovakia.png",
+        "label": "Slovak uses the letters Ľ, Ô, Ä, Ŕ and Ĺ",
+        "position": 4
+      },
+      {
+        "path": "2b4f0b76-14bb-477c-8931-94d5311f667e_roadsign_czechia_comp.png",
+        "label": "Czech road signs have a fairly thin font.  NOTE: Slovak signs normally have a much bolder font. The same font is however used in Luxembourg and Germany.",
+        "position": 5
+      },
+      {
+        "path": "40a14258-2d16-4c19-959a-b20ae9c246c6_roadsin_slovakia_comp.png",
+        "label": "Slovak road signs normally feature a very bold font. NOTE: The font on Czech signs is much thinner.",
+        "position": 6
+      },
+      {
+        "path": "cf98f6e1-da8c-4194-8d3b-c6ed523ebb10_roadsign_czechia_2_comp.png",
+        "label": "Czechia uses arrow-shaped directional signs with a filled in tip. Due to the shape, they are recognizable from behind.",
+        "position": 7
+      },
+      {
+        "path": "d81a540d-c571-4378-b04f-1a74bde4f237_roadsin_slovakia_2_comp.png",
+        "label": "Slovakia uses blue directional signs, with small white arrows.  NOTE: Czechia has large filled in white arrows instead.",
+        "position": 8
+      },
+      {
+        "path": "b011c30c-a590-442e-80c3-9c5016b8925d_streetname_czechia.png",
+        "label": "The most common type of street sign in Czechia are bright red signs, which can either be wide and stuck on walls, or thin and attached to signs posts. Note that other street signs do occur in some areas, most notably in Brno. Similarly designed blue signs are also fairly common.  Furthermore, the Czech word for street is “ulice”, unlike most Slavic languages which use “ulica”. This word is usually omitted, but finding “ulice” on street signs is still possible.  NOTE: Slovakia typically uses white street signs with a red border and blue text.",
+        "position": 9
+      },
+      {
+        "path": "2aaeb41a-32c8-4812-b482-cd4b8ce3e00e_streetname_slovakia.png",
+        "label": "White street signs with blue text and a thin red border are by far the most common in Slovakia.",
+        "position": 10
+      },
+      {
+        "path": "e5aaa2db-2cae-42f0-858d-be843906755c_misc_czechia.png",
+        "label": "House numbers in Czechia are generally written on blue or red signs with thin white borders.",
+        "position": 11
+      },
+      {
+        "path": "9814c5a4-6ebc-4558-9145-8ca0341aa533_misc_slovakia.png",
+        "label": "House numbers in Slovakia are typically written on white signs with a thin red or black border.",
+        "position": 12
+      }
+    ]
+  },
+  {
+    "title": "Holey poles",
+    "layout": 2,
+    "comment": "",
+    "images": [
+      {
+        "path": "0581ce13-f54a-48e8-9f17-1df9721e2028_holeypoles_romania.png",
+        "label": "The most common types of utility poles in Romania are holey poles with the holes going all the way to the bottom. The holes are typically either quite wide or quite tall.  NOTE: Poland and Hungary also both use holey poles. Polish holey poles do not have holes near the bottom and Hungarian holey poles generally have smaller holes than in Romania.",
+        "position": 1
+      },
+      {
+        "path": "f690a340-64f0-4702-8f36-d3235508551b_holeypoles_poland.png",
+        "label": "Poland usually has thin concrete utility poles with see-through holes. They are commonly known as “holey poles”. The holes often do not extend all the way to the bottom of the pole.",
+        "position": 2
+      },
+      {
+        "path": "ef819c6d-ded3-4b2f-99ab-2ee66d55075e_Holeypoles_Hungaria.png",
+        "label": "The most common type of utility pole in Hungary is a concrete holey pole, with relatively thin holes going all the way down to the ground.",
+        "position": 3
+      }
+    ]
+  },
+  {
+    "title": "Cars Middle East",
+    "layout": 3,
+    "comment": "",
+    "images": [
+      {
+        "path": "f3d5451f-d618-4798-9473-b2d7a97d694c_cars_oman_2.png",
+        "label": "All the coverage in Oman was taken with a white pickup truck, meaning you will either see most of the car or a large front blur with an antenna in the center",
+        "position": 2
+      },
+      {
+        "path": "b8c094ad-acb6-48bb-bedd-b5799aa38cf1_car_oman.png",
+        "label": "All the coverage in Oman was taken with a white pickup truck, meaning you will either see most of the car or a large front blur.",
+        "position": 1
+      },
+      {
+        "path": "824803fc-d347-474c-b803-0082f0d6a650_car_qatar.png",
+        "label": "In Qatar, the Google car will usually be blurred, with only the antenna on the left and a sliver of the car visible. Sometimes the entire white pickup truck can be visible. Rusty clips can be seen on the crossbar.  See the region guessing section for more information.",
+        "position": 3
+      },
+      {
+        "path": "7bd22686-4c16-4a2a-9166-28487252b975_car_qatar_2.png",
+        "label": "In Qatar, the Google car will usually be blurred, with only the antenna on the left and a sliver of the car visible. Sometimes the entire white pickup truck can be visible. Rusty clips can be seen on the crossbar.  See the region guessing section for more information.",
+        "position": 4
+      },
+      {
+        "path": "e57fc714-dc6f-469a-bd28-89461aa1ad5f_car_uae.png",
+        "label": "In almost all Generation 3 coverage, a white car with visible black roof racks was used.  NOTE: The UAE is the only Middle Eastern country where a white Google car can be found.",
+        "position": 5
+      },
+      {
+        "path": "1adcd39a-d848-4cc1-8f96-ca84373bd2f0_cars_uae_2.png",
+        "label": "In almost all Generation 3 coverage, a white car with visible black roof racks was used.  NOTE: The UAE is the only Middle Eastern country where a white Google car can be found.",
+        "position": 6
+      },
+      {
+        "path": "9b192637-a1c7-4485-a766-36284f034781_car_jordan.png",
+        "label": "While driving on the right side, yellow outer lines with white middle lines are commonly found in Jordan, Israel, and the UAE.  The black back of the Google car without an antenna can help confirm you’re in Jordan 100%.",
+        "position": 7
+      }
+    ]
+  },
+  {
+    "title": "Languages - Northern Europe",
+    "layout": 2,
+    "comment": "",
+    "images": [
+      {
+        "path": "3f264b35-7ee4-4f4f-a604-5fb4e0cbdb0f_language_sweden.png",
+        "label": "Swedish is a North Germanic language that is closely related to Danish and Norwegian. The Swedish alphabet contains the special letters Å, Ä and Ö.  NOTE: The special letters found in Swedish can also be found in some of the other Northern Germanic languages:  Danish uses Å, but not Ä or Ö.  Norwegian uses Å, but not Ä or Ö.  Icelandic uses Ö, but not Å or Ä.  Finnish uses Ä and Ö. Å is also used, but is treated as Swedish. Finnish words are typically longer and often use double vowels, which are very rare in Swedish.",
+        "position": 1
+      },
+      {
+        "path": "ef295aa5-d2e6-442b-8bbb-0904c2cf6b26_language_denmark.png",
+        "label": "Danish is a North Germanic language that is closely related to Swedish and Norwegian. The Danish alphabet contains these special letters: Æ, Ø, and Å.  NOTE: The special letters found in Danish can also be found in some of the other Northern Germanic languages:  Norwegian uses Æ, Ø, and Å.  Faroese uses Æ and Ø but not Å.   Icelandic only uses Æ.  Swedish only uses Å. In addition, Swedish uses Ä and Ö, which are not found in Danish.",
+        "position": 2
+      },
+      {
+        "path": "89ed4496-7172-4d2c-bcd0-be556ecb3368_language_norway.png",
+        "label": "The Norwegian language contains the special letters Æ, Ø and Å.  NOTE: The special letters found in Norwegian can also be found in some of the other Northern Germanic languages:  Danish uses Æ, Ø and Å.  Swedish uses Å, but not Æ or Ø. Norwegian also uses more E’s than Swedish, while Swedish uses more A’s instead. Norwegian uses “kk” where Swedish uses “ck”.  Icelandic uses Æ, but not Ø or Å.  Finnish uses Å, although it is viewed as a Swedish letter.",
+        "position": 3
+      },
+      {
+        "path": "818570de-d78a-4648-96ab-a4803f0dbb21_languages_iceland.png",
+        "label": "The Icelandic language contains a couple of unique letters. These are some of the most recognizable ones: ð þ and æ. Vowels can have the following accents: á é í ó ö ú ý. The uppercase version of ð is Ð.  NOTE: ð is also found in the Faroese language. æ is found in Danish, Norwegian and Faroese.",
+        "position": 4
+      },
+      {
+        "path": "5a5f0862-a7ee-4615-b512-201a2486aeb3_languages_faroeislands.png",
+        "label": "The Faroese language is most closely related to Icelandic, with the special letters Á, Ð, Í, Ó, Ú, Ý, Æ and Ø. It differs from Icelandic by using the letter Ø, while Icelandic uses É and Þ.",
+        "position": 5
+      }
+    ]
+  },
+  {
+    "title": "Languages - Finnic",
+    "layout": 2,
+    "comment": "Estonia, Finland",
+    "images": [
+      {
+        "path": "d69865bf-9813-4de8-8993-adc4ad0680b4_language_finland.png",
+        "label": "The Finnish language is not related to most other European languages, so it has a very unique look. It has a lot of long words and double vowels. The Finnish alphabet includes the letters ä and ö.  NOTE: Estonian is closely related to Finnish, so it can look similar. Estonian uses the letters õ and ü, which are not used in Finnish.",
+        "position": 1
+      },
+      {
+        "path": "66d46f2b-d11d-4e06-9425-d0bf7c32db24_language_estonia.png",
+        "label": "Estonian belongs to the Finnic language family. It is closely related to Finnish.  Within the Baltic languages, the following letters are unique to Estonian:  Vowels with umlauts (two dots): Ä Ö Ü.  Õ with a tilde.  NOTE: Latvian and Lithuanian are both Indo-European languages that are not related to Estonian, and therefore look very different.",
+        "position": 2
+      },
+      {
+        "path": "7f4ba1cd-7552-4a80-97b3-f0aa9d991f31_languages_hungary.png",
+        "label": "The Hungarian language has a unique look, with a very large number of acute accents, umlauts over o’s, and long words. The letters \"Ő\" and \"Ű\", with double acute accents, are unique to the language.  NOTE: Hungarian is also spoken in some parts of neighbouring countries: notably there are large Hungarian-speaking communities in central Romania and southern Slovakia.",
+        "position": 3
+      }
+    ]
+  },
+  {
+    "title": "Languages - Baltic (Latin)",
+    "layout": 2,
+    "comment": "Latvia, Lithuania",
+    "images": [
+      {
+        "path": "3903913a-beb6-4121-9138-554603d3a528_languages_latvia.png",
+        "label": "Latvian belongs to the Baltic language family. The other major member of this language family is Lithuanian, to which it is closely related.  Within the Baltic languages, the following letters are unique to Latvian:  Vowels with a macron (horizontal stripe): Ā Ē Ī.  Consonants with a small hook: Ģ Ķ Ļ Ņ.  NOTE: Estonian is not a member of the Baltic language family (despite the name), and therefore looks significantly different.",
+        "position": 1
+      },
+      {
+        "path": "b4fa2278-b1b1-4010-b1ef-479bbe72417d_languages_lithuania.png",
+        "label": "Lithuanian belongs to the Baltic language family. The other major member of this language family is Latvian, to which it is closely related.  Within the Baltic languages, the following letters are unique to Lithuanian:  Vowels with small hooks: Ą Ę Į Ų.  Ė with a single dot.  Y (also in Estonian, but only in loan words).  NOTE: Estonian is not a member of the Baltic language family (despite its name), and therefore looks significantly different.",
+        "position": 2
+      }
+    ]
+  },
+  {
+    "title": "Languages - Central/Eastern Latin",
+    "layout": 3,
+    "comment": "Romania, Hungary, Croatia, Slovakia, Slovenia, Bosnia, Montenegro, Albania, Poland, Czechia",
+    "images": [
+      {
+        "path": "73619ea0-6951-4ca5-af58-85f8ab590176_languages_romania.png",
+        "label": "**Romanian** is a Romance language similar to Italian, containing the following special letters:  Ă ă  Ș ș  Ț ț  \n\nThese letters are also found in some other European languages:  Â â, used in French, Portuguese and Turkish  Î î, used in French, Turkish and Italian",
+        "position": 1
+      },
+      {
+        "path": "4d09ffe7-9f8e-41fc-bf62-70770f756d46_languages_croatia.png",
+        "label": "**Croatian** is a Slavic language. It is always written in the Latin alphabet. ‘IJE’ is common in Croatian whereas Serbian uses only ‘E’ instead.  \n\nNOTE: The Slovene language also features a lot of ‘J’s. Serbian and Montenegrin are also very similar, but Serbia and Montenegro use both Latin and Cyrillic script.",
+        "position": 3
+      },
+      {
+        "path": "565b55dc-5730-4d36-ad12-5698cb588d08_languages_albania.png",
+        "label": "**Albanian** is not very closely related to any other European languages, and therefore has a fairly distinct look.  Words often contain the letter Ë, ë, and sometimes Ç ç.",
+        "position": 2
+      },
+      {
+        "path": "c2b2d52e-d749-446f-a5a4-b82d1d339528_language_czechia.png",
+        "label": "Czech and Slovak are mutually intelligible Slavic languages with several similarities such as acute accents above vowels (á, é, í, ó, ú, ý). However, they both have some distinct letters:  \n\n**Czech uses the letters Ř, Ě and Ů**;  Slovak uses the letters Ľ, Ô, Ä, Ŕ and Ĺ.  \n\nNOTE: Acute accents on vowels are not found in South Slavic languages.",
+        "position": 4
+      },
+      {
+        "path": "5b1b9968-14ef-49e8-8aef-760b46e16fd3_language_slovakia.png",
+        "label": "Slovak and Czech are mutually intelligible Slavic languages with several similarities such as acute accents above vowels (á, é, í, ó, ú, ý). However, they both have some distinct letters:  \n\n**Slovak uses the letters Ľ, Ô, Ä, Ŕ and Ĺ**;  Czech uses the letters Ř, Ě and Ů.  \n\nNOTE: Acute accents on vowels are not found in South Slavic languages.",
+        "position": 5
+      },
+      {
+        "path": "e80d95c5-8d15-4887-af8a-b49011f2f667_languages_slovenia.png",
+        "label": "**Slovene** is a Slavic language featuring the **special letters Č, Š, and Ž**. It is closely related to Croatian, Serbian and Montenegrin.  \n\nNOTE: On top of having the same letters as Slovene, Croatian also has the letters Ć and Đ.",
+        "position": 6
+      },
+      {
+        "path": "5d85295d-fc04-4f89-a872-f2aa03c02a7d_languagaes_serbia.png",
+        "label": "**Serbian** is a Slavic language which **uses both the cyrillic and latin script**. \n\nThese letters are unique to Serbian:  Ђ ђ  Ћ ћ  These letters are found in Serbian and Macedonian:  Љ љ  Њ њ  Џ џ. \n\nWhen written in the latin script, Serbian uses the special letters Č, Ć, Đ, Š and Ž. Note that all of these letters may also be found in Croatian and Montenegrin.",
+        "position": 7
+      },
+      {
+        "path": "c7646a1f-73f5-493d-a083-9bca45c36d5e_language_poland.png",
+        "label": "**Polish** is a Slavic language. In contrast to other slavic languages, the Polish alphabet includes:  Ł with a stroke through it (unique to Polish)  Ą and Ę with a small hook (also found in Lithuanian)  Ć, Ń, Ó, Ś, Ź with an acute accent. Of these, Ń is unique to Polish. \n\nIn addition, the only other language with Ś and Ź is Montenegrin.  Ż with a small dot (unique to Polish)  \n\n**Polish is very consonant-heavy, with lots of consonant clusters**. Polish does not use V. Instead, **it uses W a lot**, the only Slavic language to do so. Other unusually common consonants are the Z, K, and C.",
+        "position": 8
+      }
+    ]
+  },
+  {
+    "title": "Languages - Cyrillic",
+    "layout": 2,
+    "comment": "Russia, Ukraine, Bulgaria, North Macedonia",
+    "images": [
+      {
+        "path": "cac67c39-5cdc-41d9-89ee-2ebcbb00857f_language_russia_2.png",
+        "label": "The Russian language uses the Cyrillic script, and contains the special letters Ы, Э, Ё and Ъ.    Ё is also used in Mongolian and Ъ is used in Bulgarian.  NOTE: You may rarely come across Russian in both Ukraine and eastern Estonia.",
+        "position": 1
+      },
+      {
+        "path": "a20fcf9d-3233-4ba5-a6aa-458398de5321_language_ukraine.png",
+        "label": "The Ukrainian language uses the Cyrillic script.   These letters are unique to Ukrainian, compared to Russian:   Є є (not to be confused with Э э in Russian and Belarusian.)  Ґ ґ  І і  Ї ї  NOTE: Other European languages that use Cyrillic include Russian, Belarusian, Bulgarian, Serbian, and Macedonian.",
+        "position": 2
+      },
+      {
+        "path": "21659c29-aa14-44c7-af18-b4b00c531b69_language_bulgaria.png",
+        "label": "Bulgaria mainly uses the Cyrillic alphabet. However, a lot of signs will also have the Latin alphabet.  The letter “Ъ” is only found in Bulgarian and Russian, although it is fairly uncommon in Russian.",
+        "position": 3
+      },
+      {
+        "path": "6dfff269-9fb1-43d2-a16d-4d62302cbb56_languages_Nmacedonia.png",
+        "label": "Macedonian is a Slavic language which uses the Cyrillic script. Road signs have Latin on them too, although most other signs are fully in Cyrillic.   The letters ‘Ѓ’ and ‘Ќ’ are unique to Macedonian. ‘Љ’, ‘Њ’, and ‘Џ’ are only in Serbian and Macedonian.",
+        "position": 4
+      }
+    ]
+  },
+  {
+    "title": "Languages - SE Asia / Loopy",
+    "layout": 2,
+    "comment": "Thailand, Cambodia, Laos, Sri Lanka",
+    "images": [
+      {
+        "path": "c32e92f7-19d0-4ca6-8e30-75b3f63dee24_language_thailand.png",
+        "label": "**Thai script is compact and in many fonts has tiny circles within most letters**.  \n\nNOTE: The Cambodian (Khmer) script often has longer lines and more accents underneath the lettering, as opposed to the Thai script. \nThe Lao script looks similar to the Thai script. Make sure to check the driving side before guessing.",
+        "position": 1
+      },
+      {
+        "path": "c4aa8573-f7bb-4b8a-a406-f738fbd7cda3_language_cambodia.png",
+        "label": "Khmer is the official language of **Cambodia**. It has its own unique script, which is very distinct and recognizable. In most fonts, **letters have an intricate, curvy look**.   Khmer can look fairly different depending on the font used.  \n\nNOTE: The Thai and Lao scripts look similar, but the letters tend to have a less intricate look. However, some simplified Khmer fonts can look a bit like Thai and Lao.",
+        "position": 2
+      },
+      {
+        "path": "ff07729d-c253-4424-be2b-47a994ba90e8_language_laos.png",
+        "label": "**Lao** script is **compact and curvy, with some diacritics on top and below characters**.  \n\nNOTE: It is very similar to Thai script, but (in most fonts) Lao script has fewer straight lines.",
+        "position": 3
+      },
+      {
+        "path": "3e6d558c-b6a4-4123-88e1-64c017964601_language_srilanka.png",
+        "label": "In **Sri Lanka**, you will see two scripts: **Sinhala and Tamil**. You will also sometimes see English, written in Latin script.   \n\n**Sinhala** is most common, and can be found throughout the entire country. It has a **very curvy, ‘rounded’ look**.  \n\n**Tamil** is more regionally limited. It has a **distinct combination of curves, straight lines and 90° angles**. Some letters also have **diacritics shaped like dots.**\n\nNOTE: Sinhala is unique to Sri Lanka. However, Tamil can also be found in the Indian state of Tamil Nadu.",
+        "position": 4
+      }
+    ]
+  },
+  {
+    "title": "Languages - SE Asia / Latin",
+    "layout": 2,
+    "comment": "Vietnam, Indonesia, Malaysia, Philippines",
+    "images": [
+      {
+        "path": "2ae06260-4545-41c8-aac1-c99f74e221a5_langauges_vietnam.png",
+        "label": "**Vietnamese** is written in the Latin alphabet. It is immediately recognizable by its **heavy use of diacritics** (accents), which appear above, below, and even combined on the same letter. You’ll often see characters like đ, ă, ơ, ê, ộ, ư, ấ, which are uncommon in other Latin-based scripts.  \n\nNOTE: Vietnamese signs may look similar to Indonesian or Malay at a glance due to the Latin script, but the dense accents are a dead giveaway. No other Latin-script language in Southeast Asia uses this many diacritics",
+        "position": 3
+      },
+      {
+        "path": "85989f77-807a-42f2-8e25-0c155c7cba34_languages_philippines.png",
+        "label": "**Filipino** (also called Tagalog) is the national language of the Philippines, and it uses the Latin alphabet. The script is very clean and readable, with familiar Roman characters. You’ll often see a **mix of Filipino and English**, especially on road signs and public buildings. **Common Filipino markers include ng, mga, bahay, barangay, and words ending in -an or -in**.  \n\nNOTE: Filipino may resemble Indonesian, Malay, or even Spanish at a glance — but look for unique Tagalog words and English loanwords mixed in. It’s also the only Latin-script language in Asia where English words regularly appear in the same sentence.",
+        "position": 4
+      },
+      {
+        "path": "b2b64bb3-64e2-40d3-94cb-bf49a7fb48cc_language_malaysia.png",
+        "label": "The **Malay** language uses the Latin script. It is very closely related to Indonesian. These two languages are practically indistinguishable for people who do not speak either.",
+        "position": 1
+      },
+      {
+        "path": "f4087d8a-d2e8-4117-9840-ffe24af621e6_language_indonesia.png",
+        "label": "**Indonesian** can look very similar to Malaysian, however **Indonesian has been influenced by Dutch, and Malaysian by English**. These small changes in spelling may help differentiate the two.   \n\nAn example is the word television in English, which translates to ‘televisi’ in Indonesian, similar to the Dutch word ‘televisie.’ In Malaysian, it translates to ‘televisyen’, more similar to English.",
+        "position": 2
+      }
+    ]
+  },
+  {
+    "title": "Languages - Indic scripts",
+    "layout": 3,
+    "comment": "India, Bangladesh",
+    "images": [
+      {
+        "path": "7c5adbcf-3e47-418f-96b0-2e60ddc63c23_languages_india.png",
+        "label": "**Hindi** is the most common language in India and can be found in many central and northern regions. It uses the Devanagari script, which can be **recognized by the line going through the top of each word and the straight vertical lines found in the majority of all letters.**",
+        "position": 1
+      },
+      {
+        "path": "973a0d49-ee3a-49ff-8183-33378cc24470_languages_india_2.png",
+        "label": "**Marathi**, found in Maharashtra, also uses the Devanagari script, however it sometimes uses **the letter ळ which is not found in Hindi.**",
+        "position": 2
+      },
+      {
+        "path": "b7d3dda5-a5c8-4d20-86eb-319fce7df0b2_languages_india_3.png",
+        "label": "**Punjabi** can be found in Punjab in northwestern India. \n\nWhile the script looks somewhat similar to Hindi, it can generally be differentiated by the **softer shape of the letters and the horizontal bar being broken over certain letters**. \n\nIt also has some distinctly different features, such as the letters **ਨ, ਲ and ਅ as well as a diacritic in the shape of a soft curve beneath a letter.**",
+        "position": 3
+      },
+      {
+        "path": "ef64e50b-e821-4b33-b0fb-348ddfae80d0_languages_india_4.png",
+        "label": "**Gujarati**, found in Gujarat, has a script with several similarities to the Hindi script, however **it notably lacks the horizontal line at the top of every word.**",
+        "position": 4
+      },
+      {
+        "path": "0c330e3e-60df-479e-86f2-ade52cd1f76a_languages_india_5.png",
+        "label": "**Bengali** is found in northeastern India and has a similar look to Devanagari (Hindi), however it can usually be **recognized by the many letters featuring left-facing triangular shapes**.  \n\nNOTE: This is also the language found in Bangladesh.",
+        "position": 5
+      },
+      {
+        "path": "efbba7b5-6bd6-4685-b96f-41a0b9364fa2_languages_india_6.png",
+        "label": "**Assamese**, mainly found in Assam, also uses the Bengali script, **with the addition of some characters, most notably ৰ and ৱ.**",
+        "position": 6
+      },
+      {
+        "path": "c1dab30f-18a0-4002-b513-06b569b353c8_languages_india_7.png",
+        "label": "**Kannada** is found in Karnataka and has a script with a **lot of smooth curves and small circles**. It is very similar to the Telugu script, with Telugu having one additional feature described in the next tip. \n\nMany characters also feature a **distinct squiggly tail in the top right corner**, which is less common in Telugu.",
+        "position": 7
+      },
+      {
+        "path": "24b65d33-600e-423c-8b9b-ebee65a21bac_languages_india_8.png",
+        "label": "**Telugu**, found in Telangana and Andhra Pradesh, has a script very similar to Kannada, but you’ll often see **diacritics resembling checkmarks at the top of letters**.",
+        "position": 8
+      },
+      {
+        "path": "464708d6-18c6-48b0-b7f7-1ffa930a4b70_languages_india_9.png",
+        "label": "The **Tamil script** is found in Tamil Nadu and has a **distinct combination of curves, straight lines and 90° angles**. Some letters also have **diacritics shaped like dots**.  \n\nNOTE: Tamil is also commonly found in Sri Lanka.",
+        "position": 9
+      },
+      {
+        "path": "13a4b64a-085c-47a4-8471-f95ac99770a2_languages_india_10.png",
+        "label": "The **Oriya script** is found in Odisha and has a curvy look, with **many letters having wide semi-circles covering the top. Many letters have a distinct diacritic in the shape of a wide curve above the top of the letter.** \n\nA useful mnemonic is that the shape of the characters resembles a **skull emoji.**",
+        "position": 10
+      },
+      {
+        "path": "3c6a3ac0-ec48-44b7-b0e2-aa285a536475_languages_india_11.png",
+        "label": "The **Malayalam** script can be found in Kerala and mostly consists of somewhat **simple-looking curvy letters, often containing upside-down U-shapes.**",
+        "position": 11
+      },
+      {
+        "path": "f50b1a23-9274-4521-a9a7-eb28e63cdd09_languages_india_12.png",
+        "label": "**Manipuri**, also called Meitei, is the official language of Manipur. It is written using the Meitei script, which can be **recognized by its many vertical lines and right angles.**",
+        "position": 12
+      },
+      {
+        "path": "adaf12d6-da67-4a79-b0d0-fd8af98e76a5_languages_india_13.png",
+        "label": "**Mizo**, found in Mizoram, is the language most commonly found on the **Indian coverage other than English, which uses the Latin script.**",
+        "position": 13
+      }
+    ]
+  },
+  {
+    "title": "Pedestrians - 5",
+    "layout": 3,
+    "comment": "France, Finland, Netherlands, Italy, Romania, Slovenia, Czechia, Slovakia, Latvia",
+    "images": [
+      {
+        "path": "ed5178e6-efa2-4a4f-8a60-f4349cd7cd18_pedestrian_finlandd.png",
+        "label": "**Finnish** pedestrian signs have 5 stripes and a **connected head**\n\nNOTE: Pedestrian signs in Sweden and Norway usually have 4 stripes. \nIn rare cases, you can find 5 stripes in Norway.",
+        "position": 1
+      },
+      {
+        "path": "81597846-aa63-46eb-9c9b-e77f4cdafdd2_pedestrian_france.png",
+        "label": "Pedestrian crossing signs in **France** have five stripes and a disconnected head on the person. \nThey have the usual white border of French traffic signs.  Less commonly, you can find a design with two dashed lines instead of stripes.",
+        "position": 2
+      },
+      {
+        "path": "76c49206-54c3-4f7c-a62e-455dcf136e68_pedestrian_italy.png",
+        "label": "**Italian** pedestrian signs have five stripes and a basic person without a belt.",
+        "position": 4
+      },
+      {
+        "path": "eaf855b4-708c-421f-bc37-ad13b8bb8952_pedestrian_netherlands.png",
+        "label": "**Netherlands**",
+        "position": 3
+      },
+      {
+        "path": "b8d88658-43db-47a0-9be6-f9e452836e0e_pedestrian_romania.png",
+        "label": "**Romania**",
+        "position": 5
+      },
+      {
+        "path": "4ef4ffc1-0082-4a48-b969-f8fdb72e54c2_pedestrian_slovenia.png",
+        "label": "**Slovenian** pedestrian signs have five stripes and a simply drawn person without a belt.  \n\nNOTE: Austrian pedestrian signs have two dotted lines, while the person on Croatian signs has a belt.",
+        "position": 6
+      },
+      {
+        "path": "0b55e8b8-a102-4680-9968-de6e28569958_pedestrian_czechia.png",
+        "label": "**Czech** pedestrian signs have five stripes.  \n\nNOTE: The stripes on Slovak pedestrian signs are a smaller scale. This is noticeable when comparing the outermost stripes to the edge of the triangle.",
+        "position": 7
+      },
+      {
+        "path": "27532238-7fc5-4f91-a496-a9c088acc9b3_pedestrian_slovakia_1.png",
+        "label": "**Slovakia** + hat",
+        "position": 8
+      },
+      {
+        "path": "914ae544-093a-4ff3-ae6d-249bbfcf1115_pedestrian_latvia.png",
+        "label": "**Latvian** pedestrian signs have five stripes, which is unique within the Baltics. Uniquely, the pedestrian has noticeably **long legs** compared to pedestrian signs in other European countries.  \n\nThe other two Baltic countries have three stripes on their pedestrian signs.",
+        "position": 9
+      }
+    ]
+  },
+  {
+    "title": "Pedestrians - 4",
+    "layout": 2,
+    "comment": "Norway, Sweden, Iceland, Hungary, Bulgaria",
+    "images": [
+      {
+        "path": "64ff7770-a45c-44a5-820f-445d4bd4b499_pedestrian_norway.png",
+        "label": "**Square feet** \n\nIn **Norway**, pedestrian signs typically have four stripes and a very simply drawn person. Note however, that there is a version with five stripes and a version where the person is more detailed and wearing a hat.  \n\nNOTE: While Finnish pedestrian signs have five stripes, Swedish pedestrian signs have four stripes. However, the person on Swedish signs is detailed, but without a hat.",
+        "position": 1
+      },
+      {
+        "path": "6010a045-5b97-4f49-8f0c-ec9da0438c51_pedestrian_sweden.png",
+        "label": "**Shoes + Space between stripes**\n\n**Swedish** pedestrian signs have four stripes. There is notably a version featuring a female silhouette.  \n\nNOTE: Finnish and Danish pedestrian signs have five stripes. Norwegian pedestrian signs usually have four stripes, but can also have five.",
+        "position": 2
+      },
+      {
+        "path": "697b8211-e4d4-412c-bbf7-da38054b4522_pedestrian_iceland.png",
+        "label": "**Shoes + Yellow tint**\n\n**Icelandic** pedestrian signs feature four stripes and often have a **slight yellow tint**.  \n\nNOTE: Iceland is the only European country that uses pedestrian signs with a yellow background.",
+        "position": 3
+      },
+      {
+        "path": "ea39fa00-9a1d-452b-8a49-41217b1c8550_pedestrian_hungary_2.png",
+        "label": "**Bag**\n\n**Hungarian** pedestrian crossing signs have five stripes. The person is wearing a belt.\n**There is also a second, less common, type with four stripes and the person holding a bag.**",
+        "position": 4
+      },
+      {
+        "path": "3bbf24e4-f167-4b82-be2f-433a5202eb17_pedestrian_bulgaria.png",
+        "label": "**Hat**\n\n**Bulgarian** pedestrian signs have four stripes, and the person is wearing a hat.  \n\nNOTE: No other eastern or central European pedestrian signs have four stripes.",
+        "position": 5
+      }
+    ]
+  },
+  {
+    "title": "Pedestrians - 3",
+    "layout": 2,
+    "comment": "Estonia, Lithuania, Ukraine, Russia",
+    "images": [
+      {
+        "path": "0ac230dc-5bfd-4d37-8b41-0b5f7ce9d547_pedestrian_estoniz.png",
+        "label": "**Connected head - Shoes**\n\n**Estonian** pedestrian signs have 3 stripes. The shape of the pedestrian has a relatively high level of detail, detailing shoes and an attached head.  NOTE: Lithuanian signs also have 3 stripes, but the pedestrian looks less detailed.  Latvian pedestrian signs have 5 stripes.",
+        "position": 3
+      },
+      {
+        "path": "4ad29dec-90c6-4695-a20a-6b427cab5640_pedestrian_lithuania.png",
+        "label": "**Disconnected head + No feet**\n\n**Lithuanian** pedestrian signs have 3 stripes. The shape of the pedestrian has a relatively low level of detail.  \nNOTE: Both Russia and Ukraine share the same design. Estonian signs also have 3 stripes, but the pedestrian looks more detailed.  Latvian pedestrian signs have 5 stripes.",
+        "position": 2
+      },
+      {
+        "path": "b96785cd-fea4-4b14-bd3d-c6ddaea6632c_pedestrian_ukraine.png",
+        "label": "**Floating head**\n\n**Ukrainian** pedestrian signs have three stripes.  Russia, Estonia and Lithuania also use pedestrian signs with three stripes.",
+        "position": 4
+      },
+      {
+        "path": "d7e00b65-db2f-4628-bfcb-bac846337239_pedestrian_russia.png",
+        "label": "**Disconnected head - Yellow frame**\n\n**Russian** pedestrian signs have a simply drawn person and three stripes. Signs will commonly have a bright yellow border.  \n\nNOTE: Ukraine, Lithuania, Mongolia, Kazakhstan and Kyrgyzstan use the same design.",
+        "position": 1
+      }
+    ]
+  }
+]

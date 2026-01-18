@@ -1,0 +1,197 @@
+[
+  {
+    "meta": "Driving left in Asia",
+    "reponse": "Thailande, Indonésie, Singapour, Malaisie",
+    "tag": "Driving side"
+  },
+  {
+    "meta": "Yellow plates in Asia",
+    "reponse": "Laos, Thailand (commercial)",
+    "tag": "Color license plate"
+  },
+  {
+    "meta": "Blue plates in Africa",
+    "reponse": "Senegal",
+    "tag": "Color license plate"
+  },
+  {
+    "meta": "Driving left in Africa",
+    "reponse": "Kenya, Namibie, Botswana, Lesotho, South Africa, Uganda",
+    "tag": "Driving side"
+  },
+  {
+    "meta": "Driving right in Africa",
+    "reponse": "Nigeria, Senegal, Ghana, Tunisia",
+    "tag": "Driving side"
+  },
+  {
+    "meta": "Square poles in the Americas ?",
+    "reponse": "RD, PR, Uruguay",
+    "tag": "Square poles"
+  },
+  {
+    "meta": "Muslim countries in Asia",
+    "reponse": "Malaysia, Indonesia",
+    "tag": "Religion, Asia"
+  },
+  {
+    "meta": "Black google car in South America ?",
+    "reponse": "Argentina, Uruguay, Peru",
+    "tag": "Car, South America"
+  },
+  {
+    "meta": "White google car in South America ?",
+    "reponse": "Chile, Bolivia, Peru",
+    "tag": "Car, South America"
+  },
+  {
+    "meta": "Lowcam ?",
+    "reponse": "Switzerland, Japan",
+    "tag": "Car"
+  },
+  {
+    "meta": "Shitcam ?",
+    "reponse": "India, Sri Lanka, Cambodge, Nigeria, Ecuador",
+    "tag": "Car"
+  },
+  {
+    "meta": "Driving right in Asia",
+    "reponse": "Phillipines, Cambodia, Taiwan, Laos",
+    "tag": "Driving side"
+  },
+  {
+    "meta": "Chinese + Portuguese ?",
+    "reponse": "Macau",
+    "tag": "Language"
+  },
+  {
+    "meta": "All white lines ?",
+    "reponse": "Chili, Argentina, Uruguay, Australie, Ghana, Indonesia (center dashed), Malaysia (double center white)",
+    "tag": "Road lines"
+  },
+  {
+    "meta": "Outside : Yellow  -  Middle : White",
+    "reponse": "Europe: Ireland (Dashed outer yellows)\n\nMiddle East\n\nAfrica: South Africa (blue back of G car), Botswana (flat landscape, white back of G car), Lesotho (bare treeless mountains, white back of G car), Eswatini (green, wooded hills and tall golden grass, white back of G car)\nKazakhstan (rare)",
+    "tag": "Road lines"
+  },
+  {
+    "meta": "Outside : White  - Inside : single yellow  ?",
+    "reponse": "USA, Canada, Mexico, Brazil, Kenya, South Korea, Thailand, Indonesia (solid yellow line), Cambodia, Japan",
+    "tag": "Road lines"
+  },
+  {
+    "meta": "Outside : White  - Inside : Double yellow",
+    "reponse": "USA, Canada,, Brazil, Argentina, Peru, Ecuador, Mexico (possible),  Taiwan, Greece (possible)",
+    "tag": "Road lines"
+  },
+  {
+    "meta": "Americas with Central Antenna",
+    "reponse": "Brazil, Panama",
+    "tag": "Car"
+  },
+  {
+    "meta": "Red dirt ?",
+    "reponse": "Brazil, Africa",
+    "tag": "Vibe"
+  },
+  {
+    "meta": "Electricity poles in NZ ?",
+    "reponse": "Made of concrete",
+    "tag": "Poles, Oceania, New Zealand"
+  },
+  {
+    "meta": "Electricity poles in Australia ?",
+    "reponse": "Made of wood",
+    "tag": "Poles, Oceania, Australia"
+  },
+  {
+    "meta": "Road Lines : AUS vs NZ ?",
+    "reponse": "NZ \nOutter lines : White (can be dashed yellow in populated area)\nInner lines : single dashed white / unbroken double yellow\n\nAUS\nAll white lines\nInner line can be yellow in mountainous areas",
+    "tag": "Road lines, New Zealand, Australia"
+  },
+  {
+    "meta": "Square concrete poles in Europe ?",
+    "reponse": "Estonia, Lithuania, Russia, Ukraine",
+    "tag": "square poles, Europe"
+  },
+  {
+    "meta": "English in Asia ?",
+    "reponse": "India, Sri Lanka",
+    "tag": "Language"
+  },
+  {
+    "meta": "Buddhsit countries in Asia ?",
+    "reponse": "Thailand, Cambodge, Laos, Sri Lanka",
+    "tag": "Religion, Asia"
+  },
+  {
+    "meta": "Antennas in Middle East",
+    "reponse": "Oman & UAE : Center - Qatar : Left",
+    "tag": "Antenna"
+  },
+  {
+    "meta": "Pedestrian signs in Europe",
+    "reponse": "8 : Spain\n\n7 : Switzerland\n\n5 : Finland, France (disconnected head), Italy (blue corners), Netherlands (shrinking limbs), Romania (no borders), Slovenia, (disconnected head), Latvia (long legs), Serbia, Turkey\n\n4 : Norway, Sweden, Iceland (yellow tint)\n\n3 : Estonia, Lithuania, Ukraine (floating head), Russia (disconnected head + Yellow frame sometimes)\n\nSingle horizontal line : Poland\n\nDashed : Austria, Belgium (lego man), Greece, Serbia, France (rare)\n\nBelt : \n5 + Belt : Germany, Hungary, \nCroatia, Portugal (high), Slovakia (floating head), North Macedonia\n\nHat +5  : czechia, slovakia (stripes close together)\n\nHat + 4 : Bulgaria\n\nBag : Hungary",
+    "tag": "Europe, pedestrian"
+  },
+  {
+    "meta": "Red Soil",
+    "reponse": "South America : Brazil, Bolivia\n\nAfrica : Kenya, Uganda, South Africa, Ghana\n\nAsia : Cambodge, Thailand, Sri Lanka\n\nPacific : Australia (except SE Coast)",
+    "tag": "Soil"
+  },
+  {
+    "meta": "White Soil",
+    "reponse": "Possible : Sweden, Finland, Estonia, Latvia (rare), Russia (NW), Australia (W and S)\n\nImpossible : Mediterranean Europe, Balkans, South America, Middle East (More yellow, Orange), Subtropical Asia",
+    "tag": "Soil"
+  },
+  {
+    "meta": "Painted green/red gate + Wooden planks ?",
+    "reponse": "Slovakia, Hungary, Romania",
+    "tag": "fence, vibe"
+  },
+  {
+    "meta": "Black and White curbs",
+    "reponse": "Ukraine, Russia, Malaysia, Indonesia",
+    "tag": "curbs"
+  },
+  {
+    "meta": "Short white dashes on outside lines ?",
+    "reponse": "Sweden, Estonia, Lithuania (sometimes)",
+    "tag": ""
+  },
+  {
+    "meta": "Short white dashes on outside lines ?",
+    "reponse": "Sweden, Estonia, Lithuania (sometimes)",
+    "tag": "Road lines, dashes"
+  },
+  {
+    "meta": "Ouside : White - Inside : None",
+    "reponse": "Sri Lanka (rural areas)",
+    "tag": "Road lines, asia"
+  },
+  {
+    "meta": "European Streetname",
+    "reponse": "Ulica : Slovenia, Croatia, Slovakia\n\nUlice : Czechia (or nothing), \n\nUtca (ùt.) : Hungary\n\nScandinavia : \nNorway : Gate(Gata)\nSweden : Gatan/Vägen\nFinland : Tie\nDenmark : Vej\n\nBaltic : \nEstonia : Tee (Tn)\nLatvia : iela\nLithuania : gatvé (g.)",
+    "tag": "Street names"
+  },
+  {
+    "meta": "Country - Philippines",
+    "reponse": "\"BRG\" : Barangay (unit of government)\nTricylcle + Side car :  If uneven > North - if even or 1 roof > South or center",
+    "tag": "philippines"
+  },
+  {
+    "meta": "Car",
+    "reponse": "Black car + Stubby antenna in S. America : Colombia",
+    "tag": "Car, South america"
+  },
+  {
+    "meta": "Antenna in South America",
+    "reponse": "Mexico, Ecuador, Colombia, Brazil",
+    "tag": "Antenna, Car, South America"
+  },
+  {
+    "meta": "Road Lines - South America",
+    "reponse": "All Yellow : Chile\n\nAll white : Chile (mostly plain), Bolivia, Argentina, Uruguay (mostly dashes)\n\nDouble Yellow : Peru, Bolivia, Argentina, Brazil\n\nYellow + Dashed Yellow : \n\nYellow + White : Bolivia, Argentina, Uruguay\n\nPeru : Yellow (dashed or double yellow)\n\nBolivia : Double yellow, Yellow and white, All white\n\nArgentina : White (dashed), Double yellow or MIX\n\nBrazil : Double yellow, Dashed yellow\n\nUruguay : Triple lines, Yellow + White, White (dashed)",
+    "tag": "Road lines, South America"
+  }
+]
